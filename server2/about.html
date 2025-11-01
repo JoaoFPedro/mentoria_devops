@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sobre o Server 2</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #e8f5e8; color: #2e7d32; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #2e7d32; }
+        .info-card { margin: 20px 0; padding: 15px; background: #f5f5f5; border-radius: 5px; border-left: 4px solid #2e7d32; }
+        .endpoint { background: #e8f5e8; padding: 10px; margin: 10px 0; border-radius: 5px; font-family: monospace; }
+        a { color: #2e7d32; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Sobre o Server 2</h1>
+        
+        <div class="info-card">
+            <h3>Informações do Servidor</h3>
+            <p><strong>Nome:</strong> nginx-server2</p>
+            <p><strong>Versão:</strong> 1.0.0</p>
+            <p><strong>Tecnologia:</strong> Nginx + Docker</p>
+            <p><strong>Rede:</strong> backend</p>
+            <p><strong>Cor temática:</strong> Verde</p>
+        </div>
+
+        <div class="info-card">
+            <h3>🔗 Endpoints Disponíveis</h3>
+            
+            <div class="endpoint">
+                <strong>GET /</strong><br>
+                Página principal do servidor
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /about</strong><br>
+                Esta página com informações do servidor
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /api/health</strong><br>
+                Health check em formato JSON<br>
+                <a href="/api/health" target="_blank">Testar endpoint</a>
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /api/info</strong><br>
+                Informações técnicas do servidor em JSON<br>
+                <a href="/api/info" target="_blank">Testar endpoint</a>
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /status</strong><br>
+                Status interno do Nginx<br>
+                <a href="/status" target="_blank">Testar endpoint</a>
+            </div>
+            
+            <div class="endpoint">
+                <strong>GET /ping</strong><br>
+                Teste de conectividade (retorna "pong")<br>
+                <a href="/ping" target="_blank">Testar endpoint</a>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <h3>🏠 Navegação</h3>
+            <p><a href="/">← Voltar para página principal</a></p>
+        </div>
+    </div>
+</body>
+</html>

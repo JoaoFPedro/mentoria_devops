@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Server 3</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fff3e0; color: #f57c00; text-align: center; padding: 50px; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #f57c00; }
+        .info { margin: 20px 0; padding: 15px; background: #f5f5f5; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Server 3 - Backend Web Server</h1>
+        <div class="info">
+            <p><strong>Hostname:</strong> nginx-server3</p>
+            <p><strong>Network:</strong> backend</p>
+            <p><strong>Status:</strong> Ativo</p>
+            <p><strong>Porta:</strong> 80 (interno)</p>
+        </div>
+        <p>Este é o <strong>Server 3</strong> rodando através do Reverse Proxy Nginx!</p>
+        <p>Acesso via Load Balancer: <code>http://localhost:8080</code></p>
+        <p>Acesso direto: <code>http://localhost:8083</code></p>
+        
+        <div class="info">
+            <h3>Endpoints Disponíveis:</h3>
+            <p><a href="/about" style="color: #f57c00;">Sobre este servidor</a></p>
+            <p><a href="/api/health" style="color: #f57c00;">Health Check (JSON)</a></p>
+            <p><a href="/api/info" style="color: #f57c00;">Informações do Servidor (JSON)</a></p>
+            <p><a href="/status" style="color: #f57c00;">Status do Nginx</a></p>
+            <p><a href="/ping" style="color: #f57c00;">Teste de Conectividade</a></p>
+        </div>
+    </div>
+</body>
+</html>
